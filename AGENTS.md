@@ -26,7 +26,7 @@ These rules are the same in all of the owner's code projects. The sections below
 
 ## This repository
 
-**Merge rule:** an implementation request includes merging, except for the privileged changes below.
+**Merge rule:** an implementation request includes merging; don't wait to be asked. Sensitive changes above still need confirmation.
 
 Repository-specific instructions are in
 [`.github/copilot-instructions.md`](.github/copilot-instructions.md). Read them
