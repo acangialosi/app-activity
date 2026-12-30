@@ -1,5 +1,7 @@
 # Default delivery workflow
 
+The common rules in [`AGENTS.md`](../AGENTS.md) apply too.
+
 ## Implementation and acceptance
 
 - For implementation tasks, own delivery from understanding the request through
@@ -64,10 +66,10 @@
 ## Pull requests and review feedback
 
 - Commit and push implementation changes to the draft pull request opened
-  before implementation. Keep it in draft until the acceptance criteria,
-  required checks, and review feedback have been addressed.
-- After each push, wait for Copilot's code review of the latest commit. Passing
-  CI checks alone does not mean the review is complete.
+  before implementation. Keep it in draft while the code is still changing.
+- Once the acceptance criteria are met and required checks pass, mark the pull
+  request ready, then wait for Copilot's code review of the latest commit.
+  Passing CI checks alone does not mean the review is complete.
 - Read the review summaries, inline comments, and unresolved review threads.
   Evaluate each finding against the code; do not apply suggestions blindly.
 - Inspect CI results, fix task-related failures and valid review findings, and
@@ -77,10 +79,10 @@
   reviewed and no valid findings remain outstanding.
 - Resolve a review thread only after its finding has been addressed or an
   explanation for rejecting it has been posted.
-- Mark the pull request ready only when the acceptance criteria are verified,
-  required checks pass, and the review-feedback process is complete. Then merge
-  without waiting for a separate user prompt, unless the user requested an
-  earlier stopping point or the change is privileged (see below). Required
+- When the acceptance criteria are verified, required checks pass, and the
+  review-feedback process is complete, merge without waiting for a separate user
+  prompt, unless the user requested an earlier stopping point or the change is
+  privileged (see below). Required
   human approvals must still be obtained; agent review does not replace them.
 - Privileged changes need explicit maintainer confirmation before merging,
   even when every check passes. A pull request is privileged if it changes
