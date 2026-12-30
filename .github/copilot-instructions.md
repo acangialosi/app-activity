@@ -1,5 +1,7 @@
 # Default delivery workflow
 
+The common rules in [`AGENTS.md`](../AGENTS.md) apply too.
+
 ## Implementation and acceptance
 
 - For implementation tasks, own delivery from understanding the request through
